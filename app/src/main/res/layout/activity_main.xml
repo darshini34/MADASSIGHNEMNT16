@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etHours"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="Study hours per week" />
+
+    <EditText
+        android:id="@+id/etAttendance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Attendance (%)" />
+
+    <EditText
+        android:id="@+id/etPrevMarks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Previous Marks" />
+
+    <Button
+        android:id="@+id/btnPredict"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Predict Performance" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Result will appear here"
+        android:paddingTop="20dp" />
+
+</LinearLayout>
